@@ -1,125 +1,165 @@
+<div align="center">
+
 # Hi 👋, I'm Tran Du Bao
+
+### Information Systems Student | Full Stack Developer | AI Enthusiast
+
+<p>
+Passionate about building scalable web applications, cloud-based systems, and AI-powered solutions.
+</p>
+
+</div>
+
+---
+
+# 👨‍💻 About Me
 
 🎓 Information Systems Student
 
-💻 Passionate about Web Development, Cloud Computing, AI Applications, and Data-Driven Systems.
+💡 Interested in:
 
-🚀 Currently building full-stack web applications and exploring AI-powered solutions.
+* Full Stack Development
+* Cloud Computing
+* Artificial Intelligence
+* Software Engineering
+* Quantitative Trading Systems
 
----
+🚀 Currently learning:
 
-## 👨‍💻 About Me
+* ReactJS & Next.js
+* Node.js & Express
+* Cloud Deployment
+* AI Agents
+* Docker
 
-- 🎓 Major: Information Systems
-- 🌱 Learning: Node.js, ReactJS, Cloud Deployment, AI Integration
-- 💡 Interested in:
-  - Full Stack Development
-  - Cloud Computing
-  - Artificial Intelligence
-  - Quantitative Trading Systems
-  - Software Engineering
-- 🎯 Career Goal:
-  Become a Full Stack Developer and Software Engineer capable of building scalable real-world applications.
+🎯 Career Goal:
 
----
-
-## 🛠️ Tech Stack
-
-### Frontend
-- HTML5
-- CSS3
-- JavaScript
-- ReactJS
-- TailwindCSS
-
-### Backend
-- Node.js
-- ExpressJS
-- PHP
-
-### Database
-- MySQL
-- SQLite
-
-### Tools
-- Git
-- GitHub
-- VS Code
-- Postman
+Become a Full Stack Software Engineer capable of designing and building real-world scalable systems.
 
 ---
 
-## 🚀 Featured Projects
+# 🛠️ Technical Skills
 
-### 🎵 MusicStream
-Music streaming platform built with ReactJS and Node.js.
+## Frontend
 
-**Tech Stack:**
-- ReactJS
-- TailwindCSS
-- Node.js
-- ExpressJS
-- MySQL
+* HTML5
+* CSS3
+* JavaScript
+* ReactJS
+* TailwindCSS
+* Bootstrap
 
-**Features:**
-- Music streaming
-- Playlist management
-- User authentication
-- Music search
-- Responsive design
+## Backend
+
+* Node.js
+* Express.js
+* PHP
+
+## Database
+
+* MySQL
+* SQLite
+
+## Tools
+
+* Git
+* GitHub
+* Postman
+* VS Code
+* Docker (Learning)
 
 ---
 
-### 🏫 School Canteen Ordering System
+# 🚀 Featured Projects
+
+## 🎵 MusicStream
+
+Music streaming platform inspired by Spotify.
+
+### Features
+
+* User Authentication
+* Music Search
+* Playlist Management
+* Music Streaming
+* Responsive UI
+
+### Tech Stack
+
+ReactJS • TailwindCSS • Node.js • Express • MySQL
+
+---
+
+## 🏫 School Canteen Ordering System
 
 Campus food ordering and delivery platform.
 
-**Tech Stack:**
-- ReactJS
-- Node.js
-- MySQL
+### Features
 
-**Features:**
-- Online ordering
-- Payment integration
-- Order tracking
-- Role-based management
+* Online Ordering
+* Payment Integration
+* Order Tracking
+* Admin Dashboard
+* Role-based Access Control
 
----
+### Tech Stack
 
-### 🥛 Milk Product Management Website
-
-Product management website with role-based access control.
-
-**Tech Stack:**
-- PHP
-- MySQL
-- Bootstrap
-
-**Features:**
-- Product management
-- User authorization
-- Image upload
-- Order management
+ReactJS • Node.js • Express • MySQL
 
 ---
 
-## 📈 Currently Learning
+## 🥛 Milk Product Management Website
 
-- Cloud Deployment (Render, Railway, Vercel)
-- Docker
-- AI Agents
-- Quantitative Trading Systems
-- Software Architecture
+Product management system with user authorization.
+
+### Features
+
+* Product CRUD
+* Image Upload
+* User Authentication
+* Order Management
+* Admin Dashboard
+
+### Tech Stack
+
+PHP • MySQL • Bootstrap
 
 ---
 
-## 📫 Contact
+# 📚 Current Learning Focus
 
-- GitHub: https://github.com/TranDuBao
-- Email: your-email@example.com
-- LinkedIn: your-linkedin-profile
+* Cloud Computing
+* System Design
+* AI Agents
+* Quantitative Trading
+* Software Architecture
 
 ---
 
-⭐ Always eager to learn new technologies and contribute to impactful projects.
+# 📊 GitHub Statistics
+
+<div align="center">
+
+![GitHub Stats](https://github-readme-stats.vercel.app/api?username=TranDuBao\&show_icons=true)
+
+![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=TranDuBao\&layout=compact)
+
+</div>
+
+---
+
+# 📫 Connect With Me
+
+* GitHub: https://github.com/TranDuBao
+* Email: [your-email@gmail.com](mailto:your-email@gmail.com)
+* LinkedIn: your-linkedin-url
+
+---
+
+<div align="center">
+
+### "Learning by Building"
+
+Always open to internship opportunities, collaboration, and exciting software projects.
+
+</div>
